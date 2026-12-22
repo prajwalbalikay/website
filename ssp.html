@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>State Scholarship Portal</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f4f8;
+    color: #263445;
+}
+
+/* Header */
+.header {
+    background: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h3 {
+    font-size: 18px;
+    color: #17283f;
+}
+
+.logo p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.student-info {
+    width: 50%;
+}
+
+.student-info div {
+    background: #edf2f7;
+    padding: 12px;
+    margin-bottom: 7px;
+    border-radius: 8px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logout {
+    width: 100%;
+    background: #d71920;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+}
+
+/* Navigation */
+.navbar {
+    background: #1d2b40;
+    padding: 12px;
+    margin: 10px 15px 25px;
+    border-radius: 8px;
+}
+
+.menu {
+    background: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Instructions */
+.instructions {
+    background: white;
+    margin: 20px 24px;
+    border-left: 3px solid #e9b52d;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.instructions h4 {
+    background: #fff8df;
+    padding: 12px;
+    margin: -20px -20px 15px;
+}
+
+.instructions p {
+    font-size: 13px;
+    margin: 12px 0;
+    color: #555;
+}
+
+/* Main Form */
+.container {
+    background: white;
+    margin: 20px 24px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 13px 5px;
+    border: none;
+    background: #edf0f4;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tabs .active {
+    background: #1769d2;
+    color: white;
+}
+
+/* SSLC Section */
+.form-section {
+    background: #edf1f6;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.form-section h4 {
+    margin-bottom: 22px;
+}
+
+.types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.types label {
+    font-size: 13px;
+    max-width: 160px;
+}
+
+.form-box {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.form-box label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 18px;
+    border: none;
+    background: #e8ecef;
+    border-radius: 6px;
+    outline: none;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.row div {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Buttons */
+.bottom-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 24px 25px;
+}
+
+.bottom-buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.next {
+    background: #1769d2;
+    color: white;
+}
+
+.previous {
+    background: #e4e7eb;
+}
+
+/* Footer */
+.footer {
+    background: #1d2b40;
+    color: white;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 13px;
+}
+
+.footer p {
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.copyright {
+    background: #172438;
+    color: #aaa;
+    padding: 15px;
+    font-size: 11px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 600px) {
+    .header {
+        display: block;
+    }
+
+    .student-info {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .tabs {
+        flex-wrap: wrap;
+    }
+
+    .tabs button {
+        flex: 1 1 40%;
+    }
+
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="logo">
+        <h3>🏛 State Scholarship Portal</h3>
+        <p>Government of Karnataka</p>
+    </div>
+
+    <div class="student-info">
+        <div>
+            <span>STUDENT NAME</span>
+            <b>Prajwal Mahalingappa Balikayi</b>
+        </div>
+
+        <div>
+            <span>SSP ID</span>
+            <b>24250451773</b>
+        </div>
+
+        <button class="logout">↪ Logout</button>
+    </div>
+</header>
+
+<!-- Navigation -->
+<div class="navbar">
+    <span class="menu">☰</span>
+</div>
+
+<!-- Instructions -->
+<div class="instructions">
+    <h4>🟡 Instructions</h4>
+    <p>🟡 Application will get rejected if any details submitted by you is found wrong/incorrect.</p>
+
+    <p>🟡 Your Application will get rejected if you have submitted 10th standard details of some other student. Please check and confirm the details submitted by you is correct and belongs to you only.</p>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button class="active">♙ SSLC</button>
+        <button>👥 Caste / Income</button>
+        <button>♿ Disability</button>
+        <button>👤 Personal</button>
+    </div>
+
+    <!-- SSLC Form -->
+    <div class="form-section">
+
+        <h4>🎁 SSLC Details</h4>
+
+        <p style="font-size:13px; margin-bottom:12px;">
+            <b>SSLC Types <span style="color:red">*</span></b>
+        </p>
+
+        <div class="types">
+            <label><input type="radio" name="sslc" checked> SSLC</label>
+
+            <label><input type="radio" name="sslc"> CBSE</label>
+
+            <label><input type="radio" name="sslc"> ICSE</label>
+
+            <label><input type="radio" name="sslc"> Other State Board / Before 2004 SSLC / IGCSE</label>
+
+            <label><input type="radio" name="sslc"> Karnataka Open School</label>
+
+            <label><input type="radio" name="sslc"> National Institute of Open Schooling (NIOS)</label>
+        </div>
+
+        <div class="form-box">
+
+            <label>Registration Number</label>
+            <input type="text" value="20240406217">
+
+            <div class="row">
+                <div>
+                    <label>Student Name As In Certificate</label>
+                    <input type="text" value="PRAJWAL MAHALINGAPPA">
+                </div>
+
+                <div>
+                    <label>Year of Passing</label>
+                    <input type="text" value="2024">
+                </div>
+
+                <div>
+                    <label>Date of Birth</label>
+                    <input type="text" value="07/07/2008">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Previous and Next -->
+<div class="bottom-buttons">
+    <button class="previous">Previous</button>
+    <button class="next">Next</button>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+
+    <div>
+        <h4>About SSP</h4>
+        <p>
+            State Scholarship Portal<br>
+            ensures efficient scholarship<br>
+            disbursement for deserving<br>
+            students.
+        </p>
+        <h3 style="color:#249bd5; margin-top:25px;">NIC</h3>
+    </div>
+
+    <div>
+        <h4>Official Links</h4>
+        <p>NSP Portal</p>
+        <p>Government of Karnataka</p>
+        <p>Ministry of Education</p>
+    </div>
+
+</footer>
+
+<div class="copyright">
+    © 2026 State Scholarship Portal. All rights reserved.
+</div>
+
+</body>
+</html>

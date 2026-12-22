@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scholarship Form</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f5f7f5;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background: #72947d;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#success {
+    color: green;
+    font-weight: bold;
+    margin-top: 20px;
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- <h2>SITARAM UINDAL FOUNDATION</h2>
+<p>SCHOLARSHIP APPLICATION FORM</p> -->
+
+<form id="myForm">
+
+<!-- <input type="text" placeholder="Enter your name" required>
+
+<input type="text" placeholder="Enter Aadhar number" required>
+
+<input type="tel" placeholder="Enter mobile number" required>
+
+<input type="date" required> -->
+
+<button type="submit">SUBMIT APPLICATION</button>
+
+</form>
+
+<p id="success">
+✓ Application Submitted Successfully!
+</p>
+
+</div>
+
+<script>
+document.getElementById("myForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    document.getElementById("success").style.display = "block";
+
+    this.reset();
+
+});
+</script>
+
+</body>
+</html>
